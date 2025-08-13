@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/tickets-gsi/static/css/main.9e5bf08d.css",
+    "main.js": "/tickets-gsi/static/js/main.a3134680.js",
+    "index.html": "/tickets-gsi/index.html",
+    "main.9e5bf08d.css.map": "/tickets-gsi/static/css/main.9e5bf08d.css.map",
+    "main.a3134680.js.map": "/tickets-gsi/static/js/main.a3134680.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9e5bf08d.css",
+    "static/js/main.a3134680.js"
+  ]
+}
